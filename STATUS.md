@@ -127,3 +127,16 @@ submission of a completed drag and cancellation, but cannot add a slot to
 the live gesture and preview. Missing APIs has the exact evidence for
 verification and duplicate search. The release request remains pending
 along with the combined GuideME launcher verification.
+
+### Focused retest on a public fix
+
+After a public Sunrise build includes the native-menu input fix, use a
+matching pinned Storage Drawers package and a disposable muted Windows
+world in the reserved slot. With `CTL`, `SUNRISE_CONTROL` and `SHOTS`
+set for that run, execute `bash tests/ingame.sh --upgrade-menu-only`.
+The fixture moves the installed iron upgrade by click, then starts a
+right drag on the first empty native slot and passes into the second.
+Both slots must receive one gold upgrade and the cursor must be empty.
+The menu snapshots, slot coordinates and clean screenshot go to `SHOTS`.
+The Windows result and the separate GuideME compatibility check are still
+required before requesting release.

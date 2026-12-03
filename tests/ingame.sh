@@ -1,9 +1,14 @@
 #!/bin/bash
 # In-game test of Storage Drawers through a running game's control socket (sunrise-ctl).
 # Usage: SUNRISE_CONTROL=<the game's control file> CTL=<sunrise-ctl> bash tests/ingame.sh
+# Add --upgrade-menu-only to verify the native menu gesture in a disposable world.
 #   SHOTS is a folder for screenshots (default target/ingame-shots); X Y Z pick the test spot.
 export MSYS_NO_PATHCONV=1
 [ -n "$SUNRISE_CONTROL" ] || { echo "set SUNRISE_CONTROL to the game's control file" >&2; exit 2; }
+case "${1:-}" in
+  ""|--upgrade-menu-only) ;;
+  *) echo "usage: bash tests/ingame.sh [--upgrade-menu-only]" >&2; exit 2 ;;
+esac
 export SUNRISE_CONTROL
 CTL=${CTL:-sunrise-ctl}
 c() { "$CTL" "$@"; }
@@ -21,6 +26,27 @@ data() { c command "data get block $1 $2 $3 $4"; }
 face() { cmd "tp @s $1.5 $2 $(($3+2)).5 180 0"; c wait 5 >/dev/null; c look-at-block $1 $2 $3 >/dev/null; c wait 3 >/dev/null; }
 use() { c interact $1 $2 $3 south >/dev/null; c wait 4 >/dev/null; }
 
+upgrade_menu() {
+    echo "== drawer screen opens with sneak + empty hand"
+    hold storagedrawers:upgrade_iron
+    face $((X+2)) $Y $Z
+    use $((X+2)) $Y $Z
+    cmd "item replace entity @p hotbar.2 with storagedrawers:upgrade_gold 2"
+    hold "minecraft:air"
+    face $((X+2)) $Y $Z
+    c interact $((X+2)) $Y $Z south --sneak >/dev/null; c wait 6 >/dev/null
+    check "drawer screen" "$(c screen)" "storagedrawers"
+    shot drawer_screen
+    if python tests/check_upgrade_menu.py "$CTL" "$SUNRISE_CONTROL" "$SHOTS"; then
+        pass=$((pass+1))
+        echo "PASS upgrade slots accept clicks and distribute items on drag"
+    else
+        fail=$((fail+1))
+        echo "FAIL upgrade slot click or drag"
+    fi
+    c close >/dev/null
+}
+
 echo "== setup (day, peaceful, a clear floor)"
 c wait-ready >/dev/null
 for k in "time set day" "gamerule advance_time false" "weather clear" "difficulty peaceful" "effect give @s minecraft:instant_health 1 10" "gamemode survival"; do cmd "$k"; done
@@ -29,6 +55,17 @@ cmd "tp @s $X.5 $Y $((Z+3)).5 180 0"
 c wait-ready >/dev/null
 cmd "fill $((X-6)) $((Y-1)) $((Z-6)) $((X+6)) $((Y+6)) $((Z+6)) air"
 cmd "fill $((X-6)) $((Y-1)) $((Z-6)) $((X+6)) $((Y-1)) $((Z+6)) stone"
+
+if [ "${1:-}" = --upgrade-menu-only ]; then
+    cmd "clear @p"
+    c select 1 >/dev/null
+    cmd "setblock $((X+2)) $Y $Z storagedrawers:spruce_full_drawers_4[facing=south]"
+    c wait 5 >/dev/null
+    upgrade_menu
+    echo "== done: $pass passed, $fail failed"
+    test "$fail" -eq 0
+    exit $?
+fi
 
 echo "== 1 a 1x1 drawer: insert the held stack, then a double click takes the inventory's matching stacks"
 cmd "setblock $X $Y $Z storagedrawers:oak_full_drawers_1[facing=south]"
@@ -136,24 +173,8 @@ c break $X $Y $Z >/dev/null; c wait 20 >/dev/null
 c collect 4 >/dev/null; c wait 10 >/dev/null
 check "the drawer item carries its contents" "$(c command "data get entity @p Inventory")" "tile"
 
-echo "== 11 the drawer screen opens with sneak + empty hand"
-hold storagedrawers:upgrade_iron
-face $((X+2)) $Y $Z
-use $((X+2)) $Y $Z
-cmd "item replace entity @p hotbar.2 with storagedrawers:upgrade_gold 2"
-hold "minecraft:air"
-face $((X+2)) $Y $Z
-c interact $((X+2)) $Y $Z south --sneak >/dev/null; c wait 6 >/dev/null
-check "drawer screen" "$(c screen)" "storagedrawers"
-shot drawer_screen
-if python tests/check_upgrade_menu.py "$CTL" "$SUNRISE_CONTROL" "$SHOTS"; then
-    pass=$((pass+1))
-    echo "PASS upgrade slots accept clicks and distribute items on drag"
-else
-    fail=$((fail+1))
-    echo "FAIL upgrade slot click or drag"
-fi
-c close >/dev/null
+echo "== 11 drawer menu"
+upgrade_menu
 
 echo "== 12 framing table and framed drawer"
 cmd "setblock $((X-4)) $Y $((Z+3)) storagedrawers:framing_table[facing=north,part=left]"

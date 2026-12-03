@@ -40,8 +40,8 @@ def main():
     for slot_id in ("slot-100002", "slot-100003"):
         x, y, width, height = slots[slot_id]
         points.extend((x + width / 2, y + height / 2))
-    # Press over the panel above the slots so both slots are entered by a move.
-    request("drag-at", "right", points[0], points[1] - 15, *points)
+    # The first slot is entered on press, and the second by pointer movement.
+    request("drag-at", "right", *points)
     request("wait", 6)
     after = menu("upgrades-after-drag")
     require_item(after, 100002, "upgrade_gold")
