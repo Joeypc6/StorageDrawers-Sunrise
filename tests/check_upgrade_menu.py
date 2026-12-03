@@ -12,7 +12,7 @@ def main():
 
     def request(*args):
         command = [ctl, "--socket", socket, "--timeout", "20", *map(str, args)]
-        return json.loads(subprocess.check_output(command, text=True))
+        return json.loads(subprocess.check_output(command, encoding="utf-8"))
 
     def menu(label):
         state = request("menu")
@@ -24,12 +24,12 @@ def main():
         if not stack or stack["item"] != f"storagedrawers:{item}" or stack["count"] != 1:
             raise AssertionError(f"slot {slot_id}: expected one {item}, got {stack}")
 
-    require_item(menu("upgrades-before"), 300, "upgrade_iron")
-    request("click-slot", 300)
+    require_item(menu("upgrades-before"), 100000, "upgrade_iron")
+    request("click-slot", 100000)
     request("wait", 4)
-    request("click-slot", 301)
+    request("click-slot", 100001)
     request("wait", 4)
-    require_item(menu("upgrades-after-click"), 301, "upgrade_iron")
+    require_item(menu("upgrades-after-click"), 100001, "upgrade_iron")
 
     request("click-slot", 2)
     request("wait", 4)
@@ -37,14 +37,15 @@ def main():
     (evidence / "upgrades-layout.json").write_text(json.dumps(ui, indent=2))
     slots = {widget["id"]: widget["bounds"] for widget in ui["widgets"]}
     points = []
-    for slot_id in ("slot-302", "slot-303"):
+    for slot_id in ("slot-100002", "slot-100003"):
         x, y, width, height = slots[slot_id]
         points.extend((x + width / 2, y + height / 2))
-    request("drag-at", "right", *points)
+    # Press over the panel above the slots so both slots are entered by a move.
+    request("drag-at", "right", points[0], points[1] - 15, *points)
     request("wait", 6)
     after = menu("upgrades-after-drag")
-    require_item(after, 302, "upgrade_gold")
-    require_item(after, 303, "upgrade_gold")
+    require_item(after, 100002, "upgrade_gold")
+    require_item(after, 100003, "upgrade_gold")
     if after["carried"] is not None:
         raise AssertionError(f"drag left a carried stack: {after['carried']}")
     request("screenshot", evidence.resolve() / "upgrades_installed.png")

@@ -32,6 +32,7 @@ cmd "fill $((X-6)) $((Y-1)) $((Z-6)) $((X+6)) $((Y-1)) $((Z+6)) stone"
 
 echo "== 1 a 1x1 drawer: insert the held stack, then a double click takes the inventory's matching stacks"
 cmd "setblock $X $Y $Z storagedrawers:oak_full_drawers_1[facing=south]"
+c wait 5 >/dev/null
 check "placed facing south" "$(c block $X $Y $Z)" "facing=south"
 cmd "clear @p"
 cmd "give @p minecraft:cobblestone 64"; cmd "give @p minecraft:cobblestone 64"

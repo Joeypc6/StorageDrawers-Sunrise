@@ -75,10 +75,55 @@ drawers, 0.032 ms at 192 empty drawers, and 0.255 ms at 192 filled drawers.
 The transfer probe confirmed 48 cobblestone in the monitored drawer's
 fourth slot during the capture.
 
-The hopper insertion candidate validates and updates the same decoded drawer
-instead of decoding its block-entity state twice. Its measured effect is
-pending a fresh pair with natural spawning disabled on both sides. The same
-candidate uses the logical atlas identifiers for both screen backgrounds, as
-documented by Dev `814d486`'s native sprite API. Its Linux all-targets check,
-six unit tests, native package build and fit check passed. Candidate SHA-256:
+### Confirmation pair
+
+The new candidate validates and updates the same decoded drawer during hopper
+insertion. It also uses the logical atlas IDs for the two screen backgrounds.
+Linux all-targets check, six unit tests, build and public Dev fit passed.
+The Windows native build `native-814d486-f45ae8d232ac` was matched to the
+package with SHA-256
 `836d9a2065ae516c9c615f49a8bc8a601fec4aaca0d032893c562d1ae74d3a18`.
+Natural spawning was disabled in both fresh worlds. Hardware, resolution,
+distances, camera and transfer fixture matched the first pair.
+
+| Workload | Added client CPU/frame | Added server wall/tick | Added server block-entity pass/tick |
+|---|---:|---:|---:|
+| 32 filled drawers, idle | +0.115 ms | +0.111 ms | +0.001 ms |
+| Walking beside the wall with four active hoppers | +0.115 ms | +0.257 ms | +0.132 ms |
+| Stationary bench with hoppers transferring | +0.108 ms | — | — |
+
+During walking, maximum client CPU was 2.547 ms on the control and 2.464 ms
+with drawers. Maximum server wall time was 1.558 and 2.220 ms respectively.
+The stationary transfer CPU maxima were 5.790 and 5.829 ms. The differences
+between these paired maxima were under 1 ms. The capture cannot attribute
+every individual hitch.
+
+The idle server block-entity span remains within budget. The active hopper
+span remains over budget. Its before/after difference against the control
+was +0.142 ms in the first pair and +0.132 ms in the confirmation pair.
+Those pairs used different spawning rules and cannot isolate the
+optimization's effect. The client geometry span still rose by 0.049 ms per
+frame in both idle and walking captures. The published engine replays the
+retained drawer geometry and items for visible blocks. The mod retains the
+front items, counts, and status indicators.
+
+The updated screenshots confirm that Upgrades and the Framing Table now
+render their panels and slot art. The Linux release-mode check passed with
+both screenshots declared in `page.toml`.
+
+The confirmation smoke test passed 29 of 30 checks, and a separate restart
+returned the same five gold ingots. Clicking moved the installed iron
+upgrade between native slots. Multi-slot quick craft failed. With two gold
+upgrades held, the right drag placed only one in the release slot when
+started on a slot, and left both carried when started above the slots.
+`tests/check_upgrade_menu.py` records the carried stack, actual menu slot
+IDs and coordinates before and after the gesture.
+
+The public client classifies slot IDs at or above `Creative::DISPLAY`
+(900) as creative display cells during press and excludes them during drag
+movement. The Upgrades screen reports its five slots as 100000–100004, so
+the drag never reaches the menu's normal slot rules. The SDK provides
+submission of a completed drag and cancellation, but cannot add a slot to
+the live gesture and preview. Missing APIs has the exact evidence for
+verification and duplicate search. The release request remains pending
+along with the combined GuideME launcher verification.

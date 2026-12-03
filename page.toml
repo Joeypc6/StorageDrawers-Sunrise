@@ -13,15 +13,28 @@ What it does:
 - Upgrades: storage (iron to tanzanite, x2 to x34), status, void, creative storage and vending, redstone (combined, max, min) and downgrade; up to five per drawer, by right-click or in the drawer's screen (sneak and right-click with an empty hand).
 - Keys: lock (keeps a slot's item when empty), concealment, quantify (shows counts) and personal; packing tape seals a drawer so it breaks with its contents.
 - Trim and framed drawers: the framing table makes framed drawers and trim in any full block's materials.
-- Optional: with the `guideme` library, W opens the guide for every block and item (English plus nine translations).
+- The optional W guide covers every block and item in English plus nine translations. The combined build with GuideME is pending verification on this Dev because the launcher rejected the linked build.
 
 Differences from the original:
 
 - Framed drawer *items* show the plain (unframed) look in inventories until Sunrise can retexture an item per stack ([sunrise#5951](https://github.com/sunrise-org/sunrise/issues/5951)). Placed framed drawers show their materials.
 - The quantify key's counts don't fade with distance (the drawer fronts are cached for performance).
 - No ore-dictionary item conversion (26.3 has none), and no add-on wood packs or integrations for other 1.7.10 mods.
+
+Performance on Sunrise Dev 814d486:
+
+- A 32-drawer wall added about 0.115 ms of client CPU time per frame during idle and walking tests on a Core i9-10850K and RTX 5070 Ti. The renderer keeps the item icons, counts, and status indicators visible.
+- The server's block-entity pass added about 0.001 ms per tick with idle drawers and 0.132 ms with four hoppers feeding the drawers. This is above the 0.1 ms budget during that transfer workload.
 """
 authors = ["Sunrise port: Joeypc6", "Justin Aquadro (jaquadro)", "GTNH Team"]
 homepage = "https://github.com/Joeypc6/StorageDrawers-Sunrise"
 issues = "https://github.com/Joeypc6/StorageDrawers-Sunrise/issues"
 categories = ["storage"]
+
+[[screenshots]]
+path = "page/upgrades.png"
+caption = "A placed 2×2 drawer with its five upgrade slots and an installed iron storage upgrade."
+
+[[screenshots]]
+path = "page/framing-table.png"
+caption = "The Framing Table has slots for a drawer and its side, trim, and front materials."
