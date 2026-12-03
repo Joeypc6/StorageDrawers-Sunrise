@@ -125,8 +125,9 @@ movement. The Upgrades screen reports its five slots as 100000–100004, so
 the drag never reaches the menu's normal slot rules. The SDK provides
 submission of a completed drag and cancellation, but cannot add a slot to
 the live gesture and preview. Missing APIs has the exact evidence for
-verification and duplicate search. The release request remains pending
-along with the combined GuideME launcher verification.
+verification and duplicate search. These are disclosed limitations for the
+first public alpha. Multi-slot drag and combined GuideME verification remain
+open for a subsequent release.
 
 ### Focused retest on a public fix
 
@@ -138,5 +139,5 @@ The fixture moves the installed iron upgrade by click, then starts a
 right drag on the first empty native slot and passes into the second.
 Both slots must receive one gold upgrade and the cursor must be empty.
 The menu snapshots, slot coordinates and clean screenshot go to `SHOTS`.
-The Windows result and the separate GuideME compatibility check are still
-required before requesting release.
+The focused Windows result and the separate GuideME compatibility check
+remain open for a subsequent release.
