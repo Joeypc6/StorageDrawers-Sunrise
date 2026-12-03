@@ -18,7 +18,7 @@ Capacité de base, en piles par emplacement :
 | Tiroirs compacts 2x2 | 4 |
 
 - **Clic droit** sur la façade : déposer la pile tenue. **Double clic droit** rapide : déposer tout ce qui correspond dans l'inventaire.
-- **Clic gauche** sur la façade : prendre une pile. **Se baisser et clic gauche** : prendre un objet.
+- **Clic gauche** sur la façade : prendre un objet. **Se baisser et clic gauche** : prendre une pile.
 - **Se baisser et clic droit** main vide : ouvre l'écran du tiroir avec ses emplacements d'amélioration.
 - Le casser fait tomber son contenu. Pour le déplacer plein, utilisez [Packing Tape](keys.md).
 

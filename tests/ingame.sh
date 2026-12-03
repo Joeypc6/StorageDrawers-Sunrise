@@ -1,5 +1,5 @@
 #!/bin/bash
-# In-game test of Storage Drawers on Sunrise main cffe922e60, through a running game's control socket (sunrise-ctl).
+# In-game test of Storage Drawers through a running game's control socket (sunrise-ctl).
 # Usage: SUNRISE_CONTROL=<the game's control file> CTL=<sunrise-ctl> bash tests/ingame.sh
 #   SHOTS is a folder for screenshots (default target/ingame-shots); X Y Z pick the test spot.
 export MSYS_NO_PATHCONV=1
@@ -44,9 +44,14 @@ check "double click took the rest (192)" "$(data $X $Y $Z Slots)" "Count: 192"
 nocheck "no cobblestone left in the inventory" "$(c inventory)" "cobblestone"
 shot one_drawer_items
 
-echo "== 2 left click takes a stack, sneak-left-click one"
+echo "== 2 left click takes one item, sneak-left-click a stack"
 c look-at-block $X $Y $Z >/dev/null
 c mouse left down >/dev/null; c wait 2 >/dev/null; c mouse left up >/dev/null; c wait 4 >/dev/null
+check "one item out (191 left)" "$(data $X $Y $Z Slots)" "Count: 191"
+use $X $Y $Z
+c key shift down >/dev/null; c wait 2 >/dev/null
+c mouse left down >/dev/null; c wait 2 >/dev/null; c mouse left up >/dev/null
+c key shift up >/dev/null; c wait 4 >/dev/null
 check "a stack out (128 left)" "$(data $X $Y $Z Slots)" "Count: 128"
 check "the stack is in the inventory" "$(c inventory)" "cobblestone"
 check "the drawer wasn't broken" "$(c block $X $Y $Z)" "oak_full_drawers_1"
@@ -119,6 +124,7 @@ shot keys
 
 echo "== 10 tape: a sealed drawer drops with its contents"
 face $X $Y $Z
+check "upgrade slot 0 holds the iron upgrade" "$(c command "data get block $X $Y $Z Upgrades")" "upgrade_iron"
 hold storagedrawers:tape; c interact $X $Y $Z south --sneak >/dev/null; c wait 4 >/dev/null
 check "sealed" "$(data $X $Y $Z Tape)" "1b"
 shot sealed
@@ -127,7 +133,6 @@ c break $X $Y $Z >/dev/null; c wait 20 >/dev/null
 c collect 4 >/dev/null; c wait 10 >/dev/null
 check "the drawer item carries its contents" "$(c command "data get entity @p Inventory")" "tile"
 
-check "upgrade slot 0 holds the iron upgrade" "$(c command "data get block $X $Y $Z Items")" "upgrade_iron"
 echo "== 11 the drawer screen opens with sneak + empty hand"
 hold "minecraft:air"
 face $((X+2)) $Y $Z
@@ -144,8 +149,9 @@ cmd "data merge block $((X-4)) $Y $Z {MatS:{id:\"minecraft:bricks\",count:1},Mat
 face $((X-4)) $Y $Z
 shot framed
 
-echo "== 13 save and reload keep the contents"
+echo "== 13 save keeps the contents"
 c save >/dev/null; c wait 20 >/dev/null
 check "half drawer still holds gold after save" "$(data $((X+4)) $Y $Z Slots)" "gold_ingot"
 
 echo "== done: $pass passed, $fail failed"
+test "$fail" -eq 0

@@ -17,7 +17,7 @@ API, written in Rust.
 
 ## Using drawers
 - Right-click the front to put in what you hold; right-click twice quickly to put in every matching stack you carry.
-- Left-click the front to take a stack; sneak and left-click to take one.
+- Left-click the front to take one item; sneak and left-click to take a stack.
 - Sneak and right-click with an empty hand to open the drawer's upgrade screen.
 
 ## Licence and credits

@@ -18,7 +18,7 @@ Grundkapazität in Stapeln pro Platz:
 | Kompakte Schubfächer 2x2 | 4 |
 
 - **Rechtsklick** auf die Vorderseite: den gehaltenen Stapel einlegen. **Schneller Doppel-Rechtsklick**: alles Passende aus dem Inventar einlegen.
-- **Linksklick** auf die Vorderseite: einen Stapel nehmen. **Schleichen und Linksklick**: einen Gegenstand nehmen.
+- **Linksklick** auf die Vorderseite: einen Gegenstand nehmen. **Schleichen und Linksklick**: einen Stapel nehmen.
 - **Schleichen und Rechtsklick** mit leerer Hand: öffnet den Schubfach-Bildschirm mit den Upgrade-Plätzen.
 - Beim Abbauen fällt der Inhalt heraus. Zum vollen Umsetzen nimm [Packband](keys.md).
 

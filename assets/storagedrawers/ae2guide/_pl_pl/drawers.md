@@ -18,7 +18,7 @@ Podstawowa pojemność, w stosach na miejsce:
 | Kompaktowe szuflady 2x2 | 4 |
 
 - **Prawy przycisk** na przód: włóż trzymany stos. **Szybki podwójny prawy przycisk**: włóż wszystkie pasujące przedmioty z ekwipunku.
-- **Lewy przycisk** na przód: weź stos. **Skradanie i lewy przycisk**: weź jedną sztukę.
+- **Lewy przycisk** na przód: weź jedną sztukę. **Skradanie i lewy przycisk**: weź stos.
 - **Skradanie i prawy przycisk** pustą ręką: otwiera ekran szuflady z miejscami na ulepszenia.
 - Zniszczona szuflada upuszcza zawartość. Aby przenieść ją pełną, użyj [Packing Tape](keys.md).
 

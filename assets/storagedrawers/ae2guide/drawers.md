@@ -52,7 +52,7 @@ Base capacity, in stacks per slot:
 | Compact Drawers 2x2 | 4 |
 
 - **Right-click** the front: put in the stack you hold. **Double right-click** quickly: put in everything matching from your inventory.
-- **Left-click** the front: take a stack. **Sneak and left-click**: take one item.
+- **Left-click** the front: take one item. **Sneak and left-click**: take a stack.
 - **Sneak and right-click** with an empty hand: open the drawer screen with its upgrade slots.
 - Breaking a drawer drops its contents. To move one full, use [Packing Tape](keys.md).
 
