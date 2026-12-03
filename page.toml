@@ -1,6 +1,8 @@
-summary = "Drawers that hold many stacks of one item each: compacting drawers, controllers, trim, framed drawers and upgrades."
+summary = "Storage Drawers alpha for Sunrise Dev 814d486, with compacting drawers, controllers, trim, framed drawers and upgrades."
 description = """
 Compartmental storage. Each drawer slot holds many stacks of a single item, shown on the drawer's front.
+
+This first public alpha targets Sunrise Dev `dev-2026-12-02-814d486` (Minecraft 26.3).
 
 A port of the GTNH 1.7.10 fork of [Storage Drawers](https://github.com/GTNewHorizons/StorageDrawers) (Justin Aquadro, GTNH Team) to [Sunrise](https://playsunrise.net) (Minecraft Java 26.3). One native mod on Sunrise's mod API: the code is a rewrite, checked against the 2.3.0-GTNH source; the textures and language files are the original mod's. LGPL-3.0-or-later, see `LICENSE` and `NOTICE`.
 
@@ -17,17 +19,18 @@ What it does:
 
 Differences from the original:
 
+- Ordinary upgrade clicks work. Dragging a stack across multiple Upgrades slots does not distribute it. [Sunrise #8000](https://github.com/sunrise-org/sunrise/issues/8000).
 - Framed drawer *items* show the plain (unframed) look in inventories until Sunrise can retexture an item per stack ([sunrise#5951](https://github.com/sunrise-org/sunrise/issues/5951)). Placed framed drawers show their materials.
 - The quantify key's counts don't fade with distance (the drawer fronts are cached for performance).
 - No ore-dictionary item conversion (26.3 has none), and no add-on wood packs or integrations for other 1.7.10 mods.
 
 Performance on Sunrise Dev 814d486:
 
-- A 32-drawer wall added about 0.115 ms of client CPU time per frame during idle and walking tests on a Core i9-10850K and RTX 5070 Ti. The renderer keeps the item icons, counts, and status indicators visible.
-- The server's block-entity pass added about 0.001 ms per tick with idle drawers and 0.132 ms with four hoppers feeding the drawers. This is above the 0.1 ms budget during that transfer workload.
+- On a Core i9-10850K and RTX 5070 Ti, a matched 32-drawer test added about 0.115 ms of client CPU time per frame at idle and while walking past four feeding hoppers.
+- The server's block-entity pass added about 0.001 ms per tick at idle and 0.132 ms while the hoppers were active. Whole-tick wall time increased by about 0.111 ms at idle and 0.257 ms with transfers. Client CPU time and active hopper processing exceeded the 0.1 ms budget.
 """
 authors = ["Sunrise port: Joeypc6", "Justin Aquadro (jaquadro)", "GTNH Team"]
-homepage = "https://github.com/Joeypc6/StorageDrawers-Sunrise"
+homepage = "https://joeypc6.github.io/StorageDrawers-Sunrise/"
 issues = "https://github.com/Joeypc6/StorageDrawers-Sunrise/issues"
 categories = ["storage"]
 
