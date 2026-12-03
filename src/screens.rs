@@ -126,10 +126,10 @@ fn coords(kind: Kind) -> &'static [[f32; 2]] {
 
 fn texture(kind: Kind) -> &'static str {
     match (kind, kind.drawer_count()) {
-        (Kind::Compacting, _) => "storagedrawers:textures/gui/drawers_comp.png",
-        (_, 1) => "storagedrawers:textures/gui/drawers_1.png",
-        (_, 2) => "storagedrawers:textures/gui/drawers_2.png",
-        _ => "storagedrawers:textures/gui/drawers_4.png",
+        (Kind::Compacting, _) => "storagedrawers:gui/drawers_comp",
+        (_, 1) => "storagedrawers:gui/drawers_1",
+        (_, 2) => "storagedrawers:gui/drawers_2",
+        _ => "storagedrawers:gui/drawers_4",
     }
 }
 

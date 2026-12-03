@@ -19,6 +19,19 @@ impl DrawerItems {
     fn read(&self, host: &mut dyn ServerHost) -> Option<(drawers::At, Drawer)> {
         drawers::at(&*host, self.level, self.pos)
     }
+
+    fn accepts(d: &Drawer, index: usize, resource: &ItemResource) -> bool {
+        if d.taped || index >= d.slots.len() {
+            return false;
+        }
+        if d.kind == Kind::Compacting && d.conv[0] == 0 {
+            return !d.is_locked(LOCK_EMPTY);
+        }
+        if d.is_locked(LOCK_EMPTY) && d.is_empty(index) {
+            return false;
+        }
+        d.enabled(index) && d.can_store(index, resource.as_stack())
+    }
 }
 
 impl ResourceHandler<ItemResource> for DrawerItems {
@@ -53,16 +66,7 @@ impl ResourceHandler<ItemResource> for DrawerItems {
 
     fn is_valid(&self, host: &mut dyn ServerHost, index: usize, resource: &ItemResource) -> bool {
         let Some((_, d)) = self.read(host) else { return false };
-        if d.taped || index >= d.slots.len() {
-            return false;
-        }
-        if d.kind == Kind::Compacting && d.conv[0] == 0 {
-            return !d.is_locked(LOCK_EMPTY);
-        }
-        if d.is_locked(LOCK_EMPTY) && d.is_empty(index) {
-            return false;
-        }
-        d.enabled(index) && d.can_store(index, resource.as_stack())
+        Self::accepts(&d, index, resource)
     }
 
     fn insert_at(
@@ -73,10 +77,13 @@ impl ResourceHandler<ItemResource> for DrawerItems {
         resource: &ItemResource,
         amount: u32,
     ) -> Result<u32, TransactionError<Overanswered>> {
-        if amount == 0 || !self.is_valid(host, index, resource) {
+        if amount == 0 {
             return Ok(0);
         }
         let Some((at, before)) = self.read(host) else { return Ok(0) };
+        if !Self::accepts(&before, index, resource) {
+            return Ok(0);
+        }
         let mut d = before.clone();
         let stack = resource.as_stack().clone();
         // The vending drawer takes its own item back without keeping it.

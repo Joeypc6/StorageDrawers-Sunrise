@@ -18,13 +18,15 @@ out() { c command "$*"; }
 hold() { cmd "item replace entity @p weapon.mainhand with $1"; c wait 4 >/dev/null; }
 data() { c command "data get block $1 $2 $3 $4"; }
 # Stand south of a block facing it (the drawers below face south, toward the player).
-face() { c tp $1.5 $2 $(($3+2)).5 >/dev/null; c wait 5 >/dev/null; c look-at-block $1 $2 $3 >/dev/null; c wait 3 >/dev/null; }
+face() { cmd "tp @s $1.5 $2 $(($3+2)).5 180 0"; c wait 5 >/dev/null; c look-at-block $1 $2 $3 >/dev/null; c wait 3 >/dev/null; }
 use() { c interact $1 $2 $3 south >/dev/null; c wait 4 >/dev/null; }
 
 echo "== setup (day, peaceful, a clear floor)"
 c wait-ready >/dev/null
 for k in "time set day" "gamerule advance_time false" "weather clear" "difficulty peaceful" "effect give @s minecraft:instant_health 1 10" "gamemode survival"; do cmd "$k"; done
 cmd "forceload add $((X-8)) $((Z-8)) $((X+8)) $((Z+8))"
+cmd "tp @s $X.5 $Y $((Z+3)).5 180 0"
+c wait-ready >/dev/null
 cmd "fill $((X-6)) $((Y-1)) $((Z-6)) $((X+6)) $((Y+6)) $((Z+6)) air"
 cmd "fill $((X-6)) $((Y-1)) $((Z-6)) $((X+6)) $((Y-1)) $((Z+6)) stone"
 
@@ -70,7 +72,7 @@ echo "== 4 2x2 and half drawers: slot by hit position"
 cmd "setblock $((X+2)) $Y $Z storagedrawers:spruce_full_drawers_4[facing=south]"
 cmd "setblock $((X+4)) $Y $Z storagedrawers:birch_half_drawers_2[facing=south]"
 hold "minecraft:iron_ingot 10"
-c tp $((X+2)).2 $Y $(($Z+2)).5 >/dev/null; c wait 3 >/dev/null
+cmd "tp @s $((X+2)).2 $Y $(($Z+2)).5 180 0"; c wait 3 >/dev/null
 c look-at $((X+2)).2 $Y.8 $Z.99 >/dev/null; c wait 2 >/dev/null
 c interact $((X+2)) $Y $Z south >/dev/null; c wait 4 >/dev/null
 check "2x2 got iron in a slot" "$(data $((X+2)) $Y $Z Slots)" "iron_ingot"
@@ -100,19 +102,19 @@ cmd "setblock $X $Y $((Z-1)) storagedrawers:controller[facing=south]"
 cmd "setblock $((X+1)) $Y $Z storagedrawers:oak_trim"
 cmd "setblock $X $((Y+1)) $((Z-1)) storagedrawers:controller_slave"
 hold "minecraft:cobblestone 7"
-c tp $X.5 $((Y+1)) $((Z-3)).5 >/dev/null; c wait 4 >/dev/null
+cmd "tp @s $X.5 $Y $((Z-3)).5 0 0"; c wait 4 >/dev/null
 cmd "setblock $X $Y $((Z-1)) storagedrawers:controller[facing=north]"
 c look-at-block $X $Y $((Z-1)) >/dev/null; c wait 2 >/dev/null
 c interact $X $Y $((Z-1)) north >/dev/null; c wait 4 >/dev/null
 check "controller put 7 into the cobblestone drawer (140)" "$(data $X $Y $Z Slots)" "Count: 140"
 
 echo "== 8 redstone upgrade gives a signal"
+cmd "setblock $((X-1)) $Y $Z minecraft:redstone_lamp"
 hold storagedrawers:upgrade_redstone_max
 face $X $Y $Z; use $X $Y $Z
-cmd "setblock $X $Y $((Z+1)) minecraft:redstone_lamp"
 c wait 6 >/dev/null
-check "lamp lit by the drawer" "$(c block $X $Y $((Z+1)))" "lit=true"
-cmd "setblock $X $Y $((Z+1)) air"
+check "lamp lit by the drawer" "$(c block $((X-1)) $Y $Z)" "lit=true"
+cmd "setblock $((X-1)) $Y $Z air"
 
 echo "== 9 lock and shroud keys"
 face $((X+4)) $Y $Z
@@ -134,11 +136,22 @@ c collect 4 >/dev/null; c wait 10 >/dev/null
 check "the drawer item carries its contents" "$(c command "data get entity @p Inventory")" "tile"
 
 echo "== 11 the drawer screen opens with sneak + empty hand"
+hold storagedrawers:upgrade_iron
+face $((X+2)) $Y $Z
+use $((X+2)) $Y $Z
+cmd "item replace entity @p hotbar.2 with storagedrawers:upgrade_gold 2"
 hold "minecraft:air"
 face $((X+2)) $Y $Z
 c interact $((X+2)) $Y $Z south --sneak >/dev/null; c wait 6 >/dev/null
 check "drawer screen" "$(c screen)" "storagedrawers"
 shot drawer_screen
+if python tests/check_upgrade_menu.py "$CTL" "$SUNRISE_CONTROL" "$SHOTS"; then
+    pass=$((pass+1))
+    echo "PASS upgrade slots accept clicks and distribute items on drag"
+else
+    fail=$((fail+1))
+    echo "FAIL upgrade slot click or drag"
+fi
 c close >/dev/null
 
 echo "== 12 framing table and framed drawer"
@@ -148,6 +161,14 @@ cmd "setblock $((X-4)) $Y $Z storagedrawers:framed_full_drawers_2[facing=south]"
 cmd "data merge block $((X-4)) $Y $Z {MatS:{id:\"minecraft:bricks\",count:1},MatT:{id:\"minecraft:stone\",count:1},MatF:{id:\"minecraft:oak_planks\",count:1}}"
 face $((X-4)) $Y $Z
 shot framed
+cmd "tp @s $((X-4)).5 $Y $((Z+1)).5 0 0"
+c wait 5 >/dev/null
+c look-at-block $((X-4)) $Y $((Z+3)) >/dev/null
+c interact $((X-4)) $Y $((Z+3)) north >/dev/null
+c wait 6 >/dev/null
+check "framing table screen" "$(c screen)" "storagedrawers"
+shot framing_screen
+c close >/dev/null
 
 echo "== 13 save keeps the contents"
 c save >/dev/null; c wait 20 >/dev/null

@@ -250,7 +250,7 @@ fn create(_host: &dyn ClientHost, open: MenuScreenOpen<'_>) -> Option<MenuScreen
     };
     Some(MenuScreen::new(layout).with_draw(move |host, frame, ctx| {
         let o = frame.origin;
-        ctx.sprite("storagedrawers:textures/gui/framing.png", [0.0, 0.0, 176.0, 166.0], [o[0], o[1], 176.0, 166.0], None);
+        ctx.sprite("storagedrawers:gui/framing", [0.0, 0.0, 176.0, 166.0], [o[0], o[1], 176.0, 166.0], None);
         let name = title.as_ref().map(|t| host.text_string(t)).unwrap_or_else(|| lang(host, "storageDrawers.container.framingTable", "Framing Table"));
         ctx.text(&name, [o[0] + 8.0, o[1] + 6.0], 0xFF40_4040, false);
         ctx.text(&lang(host, "container.inventory", "Inventory"), [o[0] + 8.0, o[1] + 72.0], 0xFF40_4040, false);

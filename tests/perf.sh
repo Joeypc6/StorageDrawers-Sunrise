@@ -23,12 +23,16 @@ ctl wait-ready >"$output/ready.json"
 ctl hello >"$output/build.json"
 cmd "time set day"
 cmd "gamerule advance_time false"
+if [[ ${SD_PERF_SHORT:-0} == 1 ]]; then
+    cmd "gamerule spawn_mobs false"
+fi
 cmd "weather clear"
 cmd "difficulty peaceful"
 cmd "gamemode creative"
 cmd "tp @s 304.5 152 310.5 180 0"
 ctl wait-ready >/dev/null
-cmd "fill 289 149 297 319 165 319 minecraft:air"
+# The fresh world may already have air throughout this box.
+ctl command "fill 289 149 297 319 165 319 minecraft:air" >"$output/clear.json"
 cmd "fill 289 149 297 319 149 319 minecraft:stone"
 
 items=(cobblestone oak_log iron_ingot redstone)
@@ -57,6 +61,10 @@ idle() {
     profile start --seconds 30 --no-samples >"$output/$phase-profile-start.json"
     ctl wait 240 >/dev/null
     profile stop >"$output/$phase-profile.json"
+    ctl key f1 tap >/dev/null
+    ctl wait 2 >/dev/null
+    ctl screenshot "$(cygpath -aw "$output/$phase.png")" >/dev/null
+    ctl key f1 tap >/dev/null
 }
 
 wall 4 8
@@ -73,18 +81,29 @@ for x in 296 297 298 299; do
     cmd "item replace block $x 154 300 container.0 with minecraft:cobblestone 64"
 done
 profile start --seconds 45 --no-samples >"$output/normal-profile-start.json"
+ctl bench 8 raw >"$output/normal.json" &
+normal_bench=$!
 for _ in 1 2 3 4; do
     ctl move left 1 --sneak >/dev/null
     ctl move right 1 --sneak >/dev/null
 done
+wait "$normal_bench"
 profile stop >"$output/normal-profile.json"
 ctl wait 40 >/dev/null
 ctl bench 8 raw >"$output/transfer.json"
 if [[ $mode == drawers ]]; then
     ctl command "data get block 296 153 300 Slots" >"$output/transfer-drawer.json"
 fi
+if [[ ${SD_PERF_SHORT:-0} == 1 ]]; then
+    exit 0
+fi
 cmd "fill 296 154 300 299 154 300 minecraft:air"
 cmd "fill 296 150 300 303 153 300 minecraft:air"
-wall 12 16
 cmd "tp @s 304.5 156 309.5 180 0"
+if [[ $mode == drawers ]]; then
+    cmd "fill 296 150 300 311 161 300 storagedrawers:oak_full_drawers_4[facing=south]"
+    idle empty-192
+    cmd "fill 296 150 300 311 161 300 minecraft:air"
+fi
+wall 12 16
 idle stress-192
