@@ -1,46 +1,24 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Storage Drawers for Sunrise. See the first public alpha, in-game screenshots, and known limitations.">
-  <title>Storage Drawers for Sunrise</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      background: #1d211b;
-      color: #f4eadb;
-      font: 1rem/1.6 system-ui, sans-serif;
-    }
-    body { margin: 0; }
-    main { width: min(70rem, calc(100% - 2rem)); margin-inline: auto; padding-block: 3rem; }
-    h1, h2 { font-family: Georgia, serif; line-height: 1.1; }
-    h1 { font-size: clamp(2.8rem, 8vw, 5rem); margin: 0; }
-    p { max-width: 68ch; }
-    a { color: #ffcf93; }
-    a:focus-visible { outline: 2px solid #ffcf93; outline-offset: 4px; }
-    .compatibility { color: #ffcf93; font-weight: 650; }
-    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-    figure { margin: 0; }
-    figure img { display: block; width: 100%; height: auto; border: 1px solid #796b55; box-sizing: border-box; }
-    figcaption { color: #d8cbbb; margin-block: .45rem 0; }
-    section { margin-block: 2.5rem; }
-    footer { border-top: 1px solid #796b55; padding-block-start: 1rem; }
-    @media (max-width: 44rem) { .gallery { grid-template-columns: 1fr; } }
-  </style>
-</head>
-<body>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Storage Drawers for Sunrise</title><link rel="icon" href="https://raw.githubusercontent.com/Joeypc6/StorageDrawers-Sunrise/main/icon.png">
+<meta name="description" content="Storage Drawers for Sunrise. See the first public alpha, in-game screenshots, and known limitations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&amp;family=IBM+Plex+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://joeypc6.github.io/mod-theme.css">
+<style>.hero{background-image:url("images/framing-table.png")}</style>
+</head><body>
+<nav aria-label="Project"><div class="wrap"><b><img src="https://raw.githubusercontent.com/Joeypc6/StorageDrawers-Sunrise/main/icon.png" alt="">Storage Drawers</b>
+<a href="#screenshots">Screenshots</a><a href="/">All Sunrise ports</a><a href="https://github.com/Joeypc6/StorageDrawers-Sunrise">GitHub</a>
+</div></nav>
+<header class="hero band"><div class="wrap">
+<span class="tag">2.3.0-alpha.1 · Sunrise Dev <code>814d486</code> · Minecraft 26.3</span><h1>Storage Drawers</h1><p class="lede">Store many stacks of one item in each drawer slot. Compact ingots into blocks, feed a wall through a controller, or customize the drawer’s materials at the Framing Table.</p>
+<div class="cta"><a class="btn main" href="https://github.com/Joeypc6/StorageDrawers-Sunrise/releases/tag/v2.3.0-alpha.1">Alpha download</a><a class="btn ghost" href="https://github.com/Joeypc6/StorageDrawers-Sunrise">Source code</a></div>
+</div></header>
 <main>
-  <header>
-    <h1>Storage Drawers</h1>
-    <p class="compatibility">2.3.0-alpha.1 · Sunrise Dev <code>814d486</code> · Minecraft 26.3</p>
-    <p>Store many stacks of one item in each drawer slot. Compact ingots into blocks, feed a wall through a controller, or customize the drawer’s materials at the Framing Table.</p>
-    <p><a href="https://github.com/Joeypc6/StorageDrawers-Sunrise/releases/tag/v2.3.0-alpha.1">Alpha download</a></p>
-  </header>
-
-  <section aria-labelledby="screenshots">
+<section class="band" aria-labelledby="screenshots"><div class="wrap prose">
     <h2 id="screenshots">In-game screenshots</h2>
-    <div class="gallery">
+    <div class="gal">
       <figure>
         <img src="images/upgrades.png" width="2240" height="1260" alt="Storage Drawers Upgrades panel with five slots and an installed iron upgrade">
         <figcaption>The Upgrades panel on a placed drawer.</figcaption>
@@ -51,17 +29,12 @@
       </figure>
     </div>
     <p>Captured on the Windows-tested alpha candidate running Sunrise Dev <code>814d486</code>.</p>
-  </section>
-
-  <section aria-labelledby="limitations">
+  </div></section>
+<section class="band" aria-labelledby="limitations"><div class="wrap prose">
     <h2 id="limitations">Alpha limitations</h2>
     <p>Ordinary upgrade clicks work. Dragging a stack across several upgrade slots fails on this Dev. The combined GuideME build remains unverified after launcher output verification rejected it. <a href="https://github.com/sunrise-org/sunrise/issues/8000">Sunrise #8000</a></p>
     <p>With 32 drawers, the matched test added about 0.115 ms of client CPU time per frame. The server’s block-entity pass added about 0.001 ms per tick at idle and 0.132 ms with four active hoppers. <a href="https://github.com/Joeypc6/StorageDrawers-Sunrise/blob/main/RELEASE-NOTES.md">Release notes and test details</a></p>
-  </section>
-
-  <footer>
-    <p>Port by Joeypc6, based on Storage Drawers by Justin Aquadro and the GTNH Team. LGPL-3.0-or-later. <a href="https://github.com/Joeypc6/StorageDrawers-Sunrise">Source and credits</a></p>
-  </footer>
+  </div></section>
 </main>
-</body>
-</html>
+<footer class="band"><div class="wrap"><p>Port by Joeypc6, based on Storage Drawers by Justin Aquadro and the GTNH Team. LGPL-3.0-or-later. <a href="https://github.com/Joeypc6/StorageDrawers-Sunrise">Source and credits</a></p></div></footer>
+</body></html>
