@@ -1,0 +1,10 @@
+{
+  "parent": "storagedrawers:block/drawer_template_full",
+  "textures": {
+    "front": "storagedrawers:block/drawers_big_oak_front_4",
+    "trim": "storagedrawers:block/drawers_big_oak_trim",
+    "ud": "storagedrawers:block/drawers_big_oak_side",
+    "we": "storagedrawers:block/drawers_big_oak_side",
+    "s": "storagedrawers:block/drawers_big_oak_side"
+  }
+}

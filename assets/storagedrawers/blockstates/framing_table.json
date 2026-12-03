@@ -1,0 +1,256 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "part": "left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_left"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "part": "left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_overlay_left"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "part": "right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_right"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "part": "right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_overlay_right"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "part": "left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "part": "left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_overlay_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "part": "right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "part": "right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_overlay_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "part": "left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "part": "left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_overlay_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "part": "right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "part": "right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_overlay_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "part": "left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "part": "left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_overlay_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "part": "right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "part": "right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/framing_table_overlay_right",
+        "y": 270
+      }
+    }
+  ]
+}

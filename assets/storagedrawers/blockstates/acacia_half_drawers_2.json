@@ -1,0 +1,1720 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "storagedrawers:block/acacia_half_drawers_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "storagedrawers:block/acacia_half_drawers_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "storagedrawers:block/acacia_half_drawers_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "storagedrawers:block/acacia_half_drawers_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/acacia_half_drawers_2",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/acacia_half_drawers_2",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/acacia_half_drawers_2",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/acacia_half_drawers_2",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/acacia_half_drawers_2",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/acacia_half_drawers_2",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/acacia_half_drawers_2",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/acacia_half_drawers_2",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_half"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_half",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_half",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_half",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_half",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_half",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_half",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_half",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_half",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_half",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_half",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_half",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_half"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_half",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_half",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_half",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_half",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_half",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_half",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_half",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_half",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_half",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_half",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_half",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_half"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_half",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_half",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_half",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_half",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_half",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_half",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_half",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_half",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_half",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_half",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_half",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_half"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_half",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_half",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_half",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_half",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_half",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_half",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_half",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_half",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_half",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_half",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_half",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_half"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_half",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_half",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_half",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_half",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_half",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_half",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_half",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_half",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_half",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_half",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_half",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_half"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_half",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_half",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_half",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_half",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_half",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_half",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_half",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_half",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_half",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_half",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_half",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_half"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_half",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_half",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_half",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_half",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_half",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_half",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_half",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_half",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_half",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_half",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_half",
+        "x": 90,
+        "y": 270
+      }
+    }
+  ]
+}

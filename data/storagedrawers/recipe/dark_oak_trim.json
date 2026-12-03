@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "x": "minecraft:stick",
+    "y": "minecraft:dark_oak_planks"
+  },
+  "pattern": [
+    "xyx",
+    "yyy",
+    "xyx"
+  ],
+  "result": {
+    "count": 4,
+    "id": "storagedrawers:dark_oak_trim"
+  }
+}

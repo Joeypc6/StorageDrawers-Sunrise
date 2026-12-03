@@ -1,0 +1,27 @@
+summary = "Drawers that hold many stacks of one item each: compacting drawers, controllers, trim, framed drawers and upgrades."
+description = """
+Compartmental storage. Each drawer slot holds many stacks of a single item, shown on the drawer's front.
+
+A port of the GTNH 1.7.10 fork of [Storage Drawers](https://github.com/GTNewHorizons/StorageDrawers) (Justin Aquadro, GTNH Team) to [Sunrise](https://playsunrise.net) (Minecraft Java 26.3). One native mod on Sunrise's mod API: the code is a rewrite, checked against the 2.3.0-GTNH source; the textures and language files are the original mod's. LGPL-3.0-or-later, see `LICENSE` and `NOTICE`.
+
+What it does:
+
+- Drawers in six woods: full 1x1, 1x2 and 2x2, and half-depth 1x2 and 2x2 (32, 16, 8, 8 and 4 stacks per slot).
+- Right-click the front to put in what you hold, twice quickly to put in every matching stack you carry. Left-click to take one item, sneak and left-click to take a stack.
+- The compacting drawer links blocks, ingots and nuggets (or any 3x3 / 2x2 compression from the crafting recipes) in one pool.
+- The controller feeds a whole wall of drawers: right-click its front to store into the drawers that hold the item; hoppers and pipes reach every drawer through it or a controller slave.
+- Upgrades: storage (iron to tanzanite, x2 to x34), status, void, creative storage and vending, redstone (combined, max, min) and downgrade; up to five per drawer, by right-click or in the drawer's screen (sneak and right-click with an empty hand).
+- Keys: lock (keeps a slot's item when empty), concealment, quantify (shows counts) and personal; packing tape seals a drawer so it breaks with its contents.
+- Trim and framed drawers: the framing table makes framed drawers and trim in any full block's materials.
+- Optional: with the `guideme` library, W opens the guide for every block and item (English plus nine translations).
+
+Differences from the original:
+
+- Framed drawer *items* show the plain (unframed) look in inventories until Sunrise can retexture an item per stack ([sunrise#5951](https://github.com/sunrise-org/sunrise/issues/5951)). Placed framed drawers show their materials.
+- The quantify key's counts don't fade with distance (the drawer fronts are cached for performance).
+- No ore-dictionary item conversion (26.3 has none), and no add-on wood packs or integrations for other 1.7.10 mods.
+"""
+authors = ["Sunrise port: Joeypc6", "Justin Aquadro (jaquadro)", "GTNH Team"]
+homepage = "https://github.com/Joeypc6/StorageDrawers-Sunrise"
+issues = "https://github.com/Joeypc6/StorageDrawers-Sunrise/issues"
+categories = ["storage"]

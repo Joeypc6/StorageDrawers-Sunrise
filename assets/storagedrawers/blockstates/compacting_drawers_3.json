@@ -1,0 +1,7719 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_off"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_0"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_1"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_2"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_3"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_4"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_5"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_6"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_off"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_0"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_1"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_2"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_3"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_4"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_5"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_6"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_off"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_0"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_1"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_2"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_3"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_4"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_5"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_6"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_off",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_4",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_5",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_6",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_off",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_4",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_5",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_6",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_off",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_4",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_5",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_6",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_off",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_4",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_5",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_6",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_off",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_4",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_5",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_6",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_off",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_4",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_5",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_6",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_4",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_5",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_6",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_4",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_5",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_6",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_4",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_5",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_6",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_off",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_0",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_1",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_2",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_3",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_4",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_5",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_6",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_off",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_0",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_1",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_2",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_3",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_4",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_5",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_6",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_off",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_0",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_1",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_2",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_3",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_4",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_5",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_6",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_off",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_0",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_1",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_2",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_3",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_4",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_5",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_6",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_off",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_0",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_1",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_2",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_3",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_4",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_5",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_6",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_off",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_0",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_1",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_2",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_3",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_4",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_5",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_6",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_off",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_0",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_1",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_2",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_3",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_4",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_5",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_6",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_off",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_0",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_1",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_2",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_3",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_4",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_5",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_6",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_off",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_0",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_1",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_2",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_3",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_4",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_5",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_6",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_off",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_0",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_1",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_2",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_3",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_4",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_5",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_6",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_off",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_0",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_1",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_2",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_3",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_4",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_5",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_6",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_off",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_0",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_1",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_2",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_3",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_4",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_5",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_6",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_0",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_1",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_2",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_3",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_4",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_5",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_6",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_0",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_1",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_2",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_3",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_4",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_5",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_6",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_0",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_1",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_2",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_3",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_4",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_5",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_6",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_0",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_1",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_2",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_3",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_4",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_5",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_6",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_0",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_1",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_2",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_3",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_4",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_5",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_6",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_0",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_1",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_2",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_3",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_4",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_5",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_6",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_0",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_1",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_2",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_3",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_4",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_5",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_6",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_0",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_1",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_2",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_3",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_4",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_5",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_6",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_0",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_1",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_2",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_3",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_4",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_5",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_6",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_0",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_1",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_2",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_3",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_4",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_5",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "0"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f0_6",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_0",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_1",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_2",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_3",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_4",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_5",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "1"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f1_6",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "off"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "0"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_0",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "1"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_1",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "2"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_2",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "3"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_3",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "4"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_4",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "5"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_5",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "front": "2"
+          },
+          {
+            "ind": "6"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/compacting_drawers_3_f2_6",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_full",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_full",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_full",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_full",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_full",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_full",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_full",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_full",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_full",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_full",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "iron"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_iron_full",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_full",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_full",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_full",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_full",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_full",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_full",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_full",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_full",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_full",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_full",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "gold"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_gold_full",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_full",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_full",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_full",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_full",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_full",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_full",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_full",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_full",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_full",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_full",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "obsidian"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_obsidian_full",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_full",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_full",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_full",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_full",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_full",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_full",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_full",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_full",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_full",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_full",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "diamond"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_diamond_full",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_full",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_full",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_full",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_full",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_full",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_full",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_full",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_full",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_full",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_full",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "emerald"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_emerald_full",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_full",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_full",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_full",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_full",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_full",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_full",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_full",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_full",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_full",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_full",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "ruby"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_ruby_full",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_full",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_full",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_full",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_full",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_full",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_full",
+        "x": 270,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_full",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "0"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_full",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "1"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_full",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "2"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_full",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "rotation": "3"
+          },
+          {
+            "upgrade": "tanzanite"
+          }
+        ]
+      },
+      "apply": {
+        "model": "storagedrawers:block/drawer_overlay_tanzanite_full",
+        "x": 90,
+        "y": 270
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "storagedrawers:upgrade_lock",
+    "minecraft:name_tag"
+  ],
+  "result": {
+    "id": "storagedrawers:personal_key"
+  }
+}

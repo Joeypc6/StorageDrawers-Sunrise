@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "x": "minecraft:acacia_planks",
+    "y": "minecraft:chest"
+  },
+  "pattern": [
+    "yxy",
+    "xxx",
+    "yxy"
+  ],
+  "result": {
+    "count": 4,
+    "id": "storagedrawers:acacia_full_drawers_4"
+  }
+}

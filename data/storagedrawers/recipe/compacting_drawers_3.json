@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "x": "minecraft:stone",
+    "y": "minecraft:iron_ingot",
+    "z": "minecraft:piston",
+    "w": "#storagedrawers:drawers"
+  },
+  "pattern": [
+    "xxx",
+    "zwz",
+    "xyx"
+  ],
+  "result": {
+    "id": "storagedrawers:compacting_drawers_3"
+  }
+}

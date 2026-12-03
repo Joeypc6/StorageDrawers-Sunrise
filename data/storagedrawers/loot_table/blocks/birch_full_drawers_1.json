@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "storagedrawers:birch_full_drawers_1"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "storagedrawers:blocks/birch_full_drawers_1"
+}

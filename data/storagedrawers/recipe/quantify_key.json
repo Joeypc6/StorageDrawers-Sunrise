@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "storagedrawers:upgrade_lock",
+    "minecraft:writable_book"
+  ],
+  "result": {
+    "id": "storagedrawers:quantify_key"
+  }
+}
