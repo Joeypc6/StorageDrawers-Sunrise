@@ -12,7 +12,7 @@
 <a href="#features">Features</a><a href="#gallery">Screenshots</a><a href="#perf">Performance</a><a href="#about">About</a><a href="https://github.com/Joeypc6/StorageDrawers-Sunrise">GitHub</a>
 </div></nav>
 <header class="hero band"><div class="wrap">
-<span class="tag">2.3.0-alpha.1 · Sunrise Dev <code>814d486</code> · Minecraft 26.3</span><h1>Storage Drawers</h1><p class="lede">Store many stacks of one item in each drawer slot. Compact ingots into blocks, feed a wall through a controller, or customize the drawer’s materials at the Framing Table.</p>
+<span class="tag">2.3.0-alpha.1 · Sunrise Dev <code>814d486</code> · Minecraft 26.3</span><h1>Storage Drawers</h1><p class="lede">Store many stacks of one item in each drawer slot. Compact ingots into blocks, feed a wall through a controller, or customize the drawer’s materials at the Framing Table.</p><p class="note">Parity: 35% of the Java mod (audited 2026-12-05) · <a href="https://github.com/Joeypc6/StorageDrawers-Sunrise/blob/main/PARITY.md">audit table</a> · most other rows are untested rather than known to differ.</p>
 <div class="cta"><a class="btn main" href="https://github.com/Joeypc6/StorageDrawers-Sunrise/releases/tag/v2.3.0-alpha.1">Alpha download</a><a class="btn ghost" href="https://github.com/Joeypc6/StorageDrawers-Sunrise">Source on GitHub</a><a class="btn ghost" href="https://playsunrise.net">Get Sunrise</a></div>
 </div></header>
 <section class="band" id="features"><div class="wrap"><h2>What it adds</h2><div class="feat"><div class="card"><h3>Drawer banks</h3><p>Store many stacks of one item per drawer slot.</p></div><div class="card"><h3>Compacting drawers</h3><p>Compact ingots into blocks.</p></div><div class="card"><h3>Framing Table</h3><p>Customize drawer materials.</p></div></div></div></section>
@@ -36,14 +36,16 @@
 <div class="meter"><div class="row"><span>Client CPU, per frame</span><span>+0.115 ms</span></div><div class="track" aria-hidden="true"><div class="fill" style="width:71.875%"></div><div class="budget" style="left:62.500%"></div></div></div><div class="meter"><div class="row"><span>Server block entities, per tick</span><span>+0.132 ms</span></div><div class="track" aria-hidden="true"><div class="fill" style="width:82.500%"></div><div class="budget" style="left:62.500%"></div></div></div><p>With 32 drawers, the matched test added about 0.115 ms of client CPU time per frame. The server’s block-entity pass added about 0.001 ms per tick at idle and 0.132 ms with four active hoppers. <a href="https://github.com/Joeypc6/StorageDrawers-Sunrise/blob/main/RELEASE-NOTES.md">Release notes and test details</a></p></div></section>
 <section class="band" id="known-issues"><div class="wrap prose"><h2>Known issues</h2>
     <ul>
-      <li>Drawer fronts cost more than the 0.1 ms per-frame budget on the client (about 0.115 ms with 32 filled drawers in view).</li>
-      <li>Hoppers feeding drawers cost about 0.13 ms per server tick, over the 0.1 ms budget. A fix is in progress and not yet released.</li>
+      <li>Drawer fronts cost about 0.115 ms per frame on the client with 32 filled drawers in view, over the 0.1 ms budget, and hoppers feeding drawers cost about 0.13 ms per server tick. A lighter hopper path is in progress and not yet released.</li>
       <li>Dragging a stack across several upgrade slots does not spread it; single clicks work. <a href="https://github.com/sunrise-org/sunrise/issues/8000">Sunrise #8000</a></li>
       <li>Framed drawer items look plain (unframed) in inventories; placed framed drawers show their materials. <a href="https://github.com/sunrise-org/sunrise/issues/5951">Sunrise #5951</a></li>
       <li>The quantify key's counts do not fade with distance as they do in Java.</li>
+      <li>Drawers placed facing up or down have not been checked against Java's orientation.</li>
+      <li>In 2.3.0-alpha.1 the framing table does not show its items on top. Fixed for the next release.</li>
+      <li>In 2.3.0-alpha.1 a taped compacting or framed drawer can be crafted into an upgrade template, losing its contents. Fixed for the next release.</li>
       <li>No ore-dictionary item conversion, because Minecraft 26.3 has no ore dictionary.</li>
-      <li>In 2.3.0-alpha.1, the framing table does not show its items on top, and a taped compacting or framed drawer can be used in the upgrade template recipe and loses its contents. Both are fixed for the next release.</li>
-      <li>Running together with GuideME is not yet verified on this Sunrise build.</li>
+      <li>The Java mod's add-on wood packs (Biomes O' Plenty, Forestry, Natura, Erebus and others) are not included, because those mods are not on Sunrise.</li>
+      <li>The Java mod's integrations (NEI, Waila, MineTweaker, Thaumcraft, Refined Relocation) are not included.</li>
     </ul>
   </div></section>
 <section class="band" id="about"><div class="wrap prose"><h2>About</h2>
