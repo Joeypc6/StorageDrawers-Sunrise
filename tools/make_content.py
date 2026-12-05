@@ -543,8 +543,8 @@ def write_recipes():
            f"{NS}:controller_slave", 1, "building")
     sticks8 = ["xxx", "xyx", "xxx"]
     shaped("upgrade_template", sticks8, {"x": stick, "y": drawers}, f"{NS}:upgrade_template", 2)
-    shaped("upgrade_template_from_special_drawer", sticks8, {"x": stick, "y": f"#{NS}:non_basic_drawers"},
-           f"{NS}:upgrade_template", 1)
+    # TemplateRecipe: a mod crafting serializer (src/template.rs), which refuses a taped drawer.
+    wjson(D / "recipe" / "upgrade_template_from_special_drawer.json", {"type": f"{NS}:template"})
     tpl = f"{NS}:upgrade_template"
     ring = ["xyx", "yzy", "xyx"]
     for u, mat in (("iron", "iron_ingot"), ("gold", "gold_ingot"), ("obsidian", "obsidian"),

@@ -177,10 +177,28 @@ pub(crate) fn store(host: &mut dyn ServerHost, at: &At, before: &Drawer, after: 
     if before.upgrades != after.upgrades {
         crate::screens::write_upgrade_slots(host, at.entity, after);
     }
-    let _ = at.entity.merge_data(host, after.save());
+    // Only the slots changed (a hopper or a click moved items): only their keys are written.
+    let mut rest_before = before.clone();
+    let mut rest_after = after.clone();
+    for d in [&mut rest_before, &mut rest_after] {
+        d.slots.clear();
+        d.pooled = 0;
+        d.conv = [0; 3];
+    }
+    let mut data = after.save();
+    if rest_before == rest_after {
+        data.retain(|k, _| {
+            let k = k.to_string_lossy();
+            k == "Slots" || k == "Count" || k.starts_with("Conv")
+        });
+    }
+    let _ = at.entity.merge_data(host, data);
     let _ = at.entity.set_changed(host);
     let _ = at.entity.sync(host);
-    update_state(host, at, after);
+    // A hopper's transfer changes only counts: the state is read and set only when what it shows changes.
+    if state_values(at.kind, before) != state_values(at.kind, after) {
+        update_state(host, at, after);
+    }
     if before.redstone_type().is_some() || after.redstone_type().is_some() {
         let state = at.level.block_state(&*host, at.pos).unwrap_or(at.state);
         let _ = at.level.update_neighbors(host, at.pos, state, NeighbourUpdate::Neighbours);
@@ -188,15 +206,46 @@ pub(crate) fn store(host: &mut dyn ServerHost, at: &At, before: &Drawer, after: 
     }
 }
 
-/// The state's `upgrade` (the highest storage upgrade's overlay, unless retrimmed to hide it) and, for the
-/// compacting drawer, `front` and `ind` (BlockCompDrawers.getIcon).
-pub(crate) fn update_state(host: &mut dyn ServerHost, at: &At, d: &Drawer) {
+/// What the block state shows for a drawer: `upgrade` (the highest storage upgrade's overlay, unless retrimmed to
+/// hide it) and, for the compacting drawer, `front` and `ind` (BlockCompDrawers.getIcon).
+pub(crate) fn state_values(kind: Kind, d: &Drawer) -> (&'static str, &'static str, &'static str) {
     let level = d.max_storage_level();
     let upgrade = if level > 1 && config::render_storage_upgrades() && !d.hide_upgrade {
         STORAGE_NAMES[level as usize]
     } else {
         "none"
     };
+    if kind != Kind::Compacting {
+        return (upgrade, "", "");
+    }
+    let front = if d.enabled(2) && d.stack_size(2) > 0 {
+        "2"
+    } else if d.enabled(1) && d.stack_size(1) > 0 {
+        "1"
+    } else {
+        "0"
+    };
+    const IND: [&str; 7] = ["0", "1", "2", "3", "4", "5", "6"];
+    let ind = match d.status_level() {
+        0 => "off",
+        lvl => {
+            let max = d.max_capacity(0);
+            let p = if lvl == 1 {
+                if max > 0 && d.remaining(0) == 0 { 6 } else { 0 }
+            } else if max > 0 {
+                ((d.count(0) as f32 / max as f32 * 6.99) as i32).clamp(0, 6)
+            } else {
+                0
+            };
+            IND[p as usize]
+        }
+    };
+    (upgrade, front, ind)
+}
+
+/// Sets the state's shown values (`state_values`) where they differ.
+pub(crate) fn update_state(host: &mut dyn ServerHost, at: &At, d: &Drawer) {
+    let (upgrade, front, ind) = state_values(at.kind, d);
     let flags = BlockUpdateFlags::from_bits_retain(2);
     let set = |host: &mut dyn ServerHost, k: &str, v: &str| {
         if state_property(&*host, at.level.block_state(&*host, at.pos).unwrap_or(at.state), k).as_deref() != Some(v) {
@@ -205,29 +254,8 @@ pub(crate) fn update_state(host: &mut dyn ServerHost, at: &At, d: &Drawer) {
     };
     set(host, "upgrade", upgrade);
     if at.kind == Kind::Compacting {
-        let front = if d.enabled(2) && d.stack_size(2) > 0 {
-            "2"
-        } else if d.enabled(1) && d.stack_size(1) > 0 {
-            "1"
-        } else {
-            "0"
-        };
-        let ind = match d.status_level() {
-            0 => "off".to_owned(),
-            lvl => {
-                let max = d.max_capacity(0);
-                let p = if lvl == 1 {
-                    if max > 0 && d.remaining(0) == 0 { 6 } else { 0 }
-                } else if max > 0 {
-                    ((d.count(0) as f32 / max as f32 * 6.99) as i32).clamp(0, 6)
-                } else {
-                    0
-                };
-                p.to_string()
-            }
-        };
         set(host, "front", front);
-        set(host, "ind", &ind);
+        set(host, "ind", ind);
     }
 }
 

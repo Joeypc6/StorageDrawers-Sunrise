@@ -17,6 +17,7 @@ mod network;
 mod render;
 mod screens;
 mod security;
+mod template;
 mod util;
 
 use crate::data::Kind;
@@ -101,6 +102,7 @@ impl Hooks for Mod {
         });
         network::register(r);
         framing::register(r);
+        r.register_crafting_recipe_serializer("storagedrawers:template", template::Template);
         screens::register(r);
         for id in ids.iter() {
             let k = r.item_key(id);

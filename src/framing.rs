@@ -208,6 +208,17 @@ pub(crate) fn contents_changed(host: &mut dyn ServerHost, level: LevelRef, pos: 
     }
     let result = result_for(ins[0].as_ref(), ins[1].as_ref(), ins[2].as_ref(), ins[3].as_ref());
     with_state(|s| s.framing.insert(key, (ins.clone(), result.clone())));
+    // What the table shows on top (TileEntityFramingRenderer): the made drawer and the three materials.
+    let mut show = Compound::new();
+    let shown = [result.clone(), ins[1].clone(), ins[2].clone(), ins[3].clone()];
+    for (i, st) in shown.iter().enumerate() {
+        let c = st.as_ref().and_then(|x| with_count(x, 1)).and_then(|x| stack_to_nbt(&x)).unwrap_or_default();
+        show.insert(java(&format!("Show{i}")), Tag::Compound(c));
+    }
+    if e.data(&*host).is_none_or(|d| (0..4).any(|i| d.get(&java(&format!("Show{i}"))) != show.get(&java(&format!("Show{i}"))))) {
+        let _ = e.merge_data(host, show);
+        let _ = e.sync(host);
+    }
     if slot_stack(&*host, e, 4) != result {
         let _ = host.transaction(|host, tx| {
             let _ = e.set_item_slot(host, tx, 4, result.clone());
@@ -300,6 +311,40 @@ fn open(side: HostSide<'_>, click: &BlockClick<'_>, state: BlockState) -> Option
 impl BlockEntityPart for Table {
     fn block_entity(&self, _level: LevelSide, _event: &mut BlockEntityEvent<'_>) -> Option<Compound> {
         Some(Compound::new())
+    }
+
+    fn block_entity_update_tag(&self, event: &mut BlockEntityUpdateTagEvent<'_>) -> Option<Compound> {
+        Some(event.entity.nbt().clone())
+    }
+
+    /// TileEntityFramingRenderer: on the primary half, the made drawer (scale 2, centred over both halves) and the side,
+    /// trim and front materials (scale 1.15) as dropped items.
+    fn block_entity_submit(&self, host: &dyn ClientHost, event: &mut BlockEntitySubmitEvent<'_>) {
+        learn_items(host);
+        if state_property(host, event.state, "part").as_deref() != Some("left") {
+            return;
+        }
+        let deg = match facing_of(host, event.state) {
+            2 => 90.0,
+            3 => 270.0,
+            4 => 180.0,
+            _ => 0.0,
+        };
+        let nbt = event.entity.nbt();
+        let spots: [(f32, [f32; 3]); 4] =
+            [(2.0, [0.0, 0.25, 0.0]), (1.15, [-0.225, 0.15, 0.65]), (1.15, [-0.225, 0.15, -0.65]), (1.15, [0.225, 0.15, 0.65])];
+        let draw = &mut *event.draw;
+        draw.keep();
+        for (i, (scale, t)) in spots.iter().enumerate() {
+            let Some(stack) = get_c(nbt, &format!("Show{i}")).and_then(stack_from_nbt) else { continue };
+            draw.push();
+            draw.translate([0.5, 1.0, 0.5]);
+            draw.rotate_about([0.0, 1.0, 0.0], deg, [0.0, 0.0, 0.0]);
+            draw.translate([t[0], t[1], 0.5 + t[2]]);
+            draw.scale([*scale, *scale, *scale]);
+            let _ = draw.item(&stack, ItemDisplayContext::Ground, None, i as i32);
+            draw.pop();
+        }
     }
 
     /// breakBlock: only the primary half spills its slots (not the made result, which isn't real yet).
