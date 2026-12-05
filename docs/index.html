@@ -32,12 +32,22 @@
   </div></section>
 <section class="band" id="release-compatibility"><div class="wrap prose"><h2>Release compatibility</h2><p class="note">2.3.0-alpha.1 · Sunrise Dev <code>814d486</code> · Minecraft 26.3</p></div></section>
 <section class="band" id="perf"><div class="wrap prose"><h2>Performance</h2>
-<p class="note">Dev 814d486, matched 32-drawer client scene and active four-hopper server block-entity pass. White line: the 0.1 ms added-time budget. </p>
+<p class="note">Measured on 2026-12-03 on Sunrise Dev 814d486 (2.3.0-alpha.1), on a Core i9-10850K with an RTX 5070 Ti: a matched 32-drawer client scene, and the server block-entity pass with four active hoppers. White line: the 0.1 ms added-time budget. A lighter hopper write path, not yet released, has not been measured.</p>
 <div class="meter"><div class="row"><span>Client CPU, per frame</span><span>+0.115 ms</span></div><div class="track" aria-hidden="true"><div class="fill" style="width:71.875%"></div><div class="budget" style="left:62.500%"></div></div></div><div class="meter"><div class="row"><span>Server block entities, per tick</span><span>+0.132 ms</span></div><div class="track" aria-hidden="true"><div class="fill" style="width:82.500%"></div><div class="budget" style="left:62.500%"></div></div></div><p>With 32 drawers, the matched test added about 0.115 ms of client CPU time per frame. The server’s block-entity pass added about 0.001 ms per tick at idle and 0.132 ms with four active hoppers. <a href="https://github.com/Joeypc6/StorageDrawers-Sunrise/blob/main/RELEASE-NOTES.md">Release notes and test details</a></p></div></section>
+<section class="band" id="known-issues"><div class="wrap prose"><h2>Known issues</h2>
+    <ul>
+      <li>Drawer fronts cost more than the 0.1 ms per-frame budget on the client (about 0.115 ms with 32 filled drawers in view).</li>
+      <li>Hoppers feeding drawers cost about 0.13 ms per server tick, over the 0.1 ms budget. A fix is in progress and not yet released.</li>
+      <li>Dragging a stack across several upgrade slots does not spread it; single clicks work. <a href="https://github.com/sunrise-org/sunrise/issues/8000">Sunrise #8000</a></li>
+      <li>Framed drawer items look plain (unframed) in inventories; placed framed drawers show their materials. <a href="https://github.com/sunrise-org/sunrise/issues/5951">Sunrise #5951</a></li>
+      <li>The quantify key's counts do not fade with distance as they do in Java.</li>
+      <li>No ore-dictionary item conversion, because Minecraft 26.3 has no ore dictionary.</li>
+      <li>In 2.3.0-alpha.1, the framing table does not show its items on top, and a taped compacting or framed drawer can be used in the upgrade template recipe and loses its contents. Both are fixed for the next release.</li>
+      <li>Running together with GuideME is not yet verified on this Sunrise build.</li>
+    </ul>
+  </div></section>
 <section class="band" id="about"><div class="wrap prose"><h2>About</h2>
-    <h3>Alpha limitations</h3>
-    <p>Ordinary upgrade clicks work. Dragging a stack across several upgrade slots fails on this Dev. The combined GuideME build remains unverified after launcher output verification rejected it. <a href="https://github.com/sunrise-org/sunrise/issues/8000">Sunrise #8000</a></p>
-    
+    <p>Storage Drawers for Sunrise is a Rust port of the GTNH 1.7.10 fork of Storage Drawers (Justin Aquadro, GTNH Team): drawers in six woods, compacting drawers, the controller and its slave, trim, the framing table, framed drawers, upgrades and keys. It is an alpha. It targets Sunrise Dev 814d486 (Minecraft 26.3), and its textures and translations are the original mod's.</p>
   </div></section>
 <footer class="band"><div class="wrap"><span><p>Port by Joeypc6, based on Storage Drawers by Justin Aquadro and the GTNH Team. LGPL-3.0-or-later. <a href="https://github.com/Joeypc6/StorageDrawers-Sunrise">Source and credits</a></p></span><span><a href="https://github.com/Joeypc6/StorageDrawers-Sunrise">GitHub</a> · built for <a href="https://playsunrise.net">Sunrise</a> · <a href="/">All Sunrise ports</a></span></div></footer>
 </body></html>
